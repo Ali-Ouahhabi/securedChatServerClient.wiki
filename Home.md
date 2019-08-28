@@ -16,5 +16,7 @@ Client server Authentication
 * Third step: user receive K{(‘False’|’True’)} decrypt the message if False ask the user to reenter the username and password and resend the authentication message to the server; otherwise if it is True it send back to the server the address of the Datagram Socket for peer client message 
 ## Client request to communicate with another user
 ![peer key generation](https://github.com/Ali-Ouahhabi/securedChatServerClient/blob/master/Ali%20Ouahhabi%20Problem%20set%203%20(1).svg)
-When a user Y for the first time after his authentication, want to send a message to another connected user X, it firstly send a request to the server, for the address and a symmetric key to exchange secretly with X
-At the reception of this request by the server, it generate a key and send it back to both users X and Y, X will Know that he will be expecting a message from Y and therefore he has the key Kxy to decrypt the received message from Y and also to encrypt messages for Y
+When a user Y for the first time after his authentication, want to send a message to another connected user X:
+* Client Y send a request to the server, for the address and a symmetric key to exchange secretly with X
+* At the reception of this request by the server, it generate a key and send it back to both users X and Y 
+X will know that he will be expecting a message from Y and therefore he has the key Kxy to decrypt the received message from Y and also to encrypt messages for Y
